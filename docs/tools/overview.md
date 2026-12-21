@@ -1,6 +1,6 @@
 # Publora MCP Tools Overview
 
-This page lists the tools of the April 2026 code snapshot in this repository. The hosted server at `mcp.publora.com` has a newer set: 20 personal tools and 52 `company_*` tools, documented in the [MCP Tools Reference](https://docs.publora.com/mcp/tools-reference). For Agency client work, start with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart).
+This page lists the tools of the April 2026 code snapshot in this repository. The hosted server at `mcp.publora.com` has a newer set: 22 personal tools and 53 `company_*` tools, documented in the [MCP Tools Reference](https://docs.publora.com/mcp/tools-reference). For Agency client work, start with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart).
 
 ## Posts (6 tools)
 
