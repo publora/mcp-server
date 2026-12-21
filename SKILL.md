@@ -75,7 +75,7 @@ Add to MCP settings:
 mcporter add publora --transport http --url https://mcp.publora.com --header "Authorization: Bearer sk_your_api_key"
 ```
 
-## Available Tools (20 total)
+## Available Tools (22 total)
 
 ### Posts
 
@@ -121,8 +121,10 @@ mcporter add publora --transport http --url https://mcp.publora.com --header "Au
 | `linkedin_delete_comment` | Delete a comment |
 | `linkedin_create_reshare` | Reshare a post |
 | `linkedin_list_mentionables` | List people you can @mention |
+| `linkedin_company_lookup` | Mention token from a company page link |
+| `linkedin_person_lookup` | Mention token from a public profile link (paid plans and trials) |
 
-LinkedIn statistics are REST only. Clients also list 52 `company_*` tools (72 in total) for Agency client work and Company account administration; access follows the Company account type and role. Start Agency client work with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart).
+LinkedIn statistics are REST only. Clients also list 53 `company_*` tools (75 in total) for Agency client work and Company account administration; access follows the Company account type and role. Start Agency client work with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart).
 
 ## Example Prompts
 

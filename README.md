@@ -121,12 +121,12 @@ PUBLORA_API_URL=https://api.publora.com npm start
 
 Server runs on `http://localhost:3100`
 
-The code in this repository is an April 2026 snapshot of the server. Its tool set is older: it has LinkedIn analytics and workspace tools, and lacks `attach_media`, `complete_media`, `delete_media`, `prune_media_reference`, `account_context`, `post_stats`, `profile_stats`, `linkedin_create_reshare`, `linkedin_list_mentionables` and the `company_*` Agency tools. Use the hosted server for the current tools.
+The code in this repository is an April 2026 snapshot of the server. Its tool set is older: it has LinkedIn analytics and workspace tools, and lacks `attach_media`, `complete_media`, `delete_media`, `prune_media_reference`, `account_context`, `post_stats`, `profile_stats`, `linkedin_create_reshare`, `linkedin_list_mentionables`, `linkedin_company_lookup`, `linkedin_person_lookup` and the `company_*` Agency tools. Use the hosted server for the current tools.
 </details>
 
 ---
 
-## Available Tools (20)
+## Available Tools (22)
 
 The hosted server at `mcp.publora.com/mcp` exposes:
 
@@ -169,10 +169,12 @@ The hosted server at `mcp.publora.com/mcp` exposes:
 | `linkedin_delete_comment` | Delete a comment |
 | `linkedin_create_reshare` | Repost/reshare a LinkedIn post |
 | `linkedin_list_mentionables` | List people you can @mention in a LinkedIn post |
+| `linkedin_company_lookup` | Turn a LinkedIn company page link into a mention token |
+| `linkedin_person_lookup` | Turn a public LinkedIn profile link into a mention token through your own LinkedIn Page (paid plans and trials) |
 
 LinkedIn analytics is available through the [REST API](https://docs.publora.com), not MCP. Full parameters: [MCP Tools Reference](https://docs.publora.com/mcp/tools-reference).
 
-The hosted server also lists 52 `company_*` tools (72 in total) for Agency client work and Company account administration; access follows your Company account type and role. Start Agency client work with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart). First comments: [personal posts](https://docs.publora.com/endpoints/create-post#first-comment) and [Agency posts](https://docs.publora.com/guides/agency-first-comments).
+The hosted server also lists 53 `company_*` tools (75 in total) for Agency client work and Company account administration; access follows your Company account type and role. Start Agency client work with the [Agency quickstart](https://docs.publora.com/guides/agency-quickstart). First comments: [personal posts](https://docs.publora.com/endpoints/create-post#first-comment) and [Agency posts](https://docs.publora.com/guides/agency-first-comments).
 
 ---
 
